@@ -286,8 +286,9 @@ What a client lists by default:
 | `read_doc` | Read one SocialTap docs page as Markdown: a path from search_docs or llms.txt (/docs/pagination/), or a full docs URL. |
 | `get_account` | Get the account, balance and calling key. |
 | `buy_credits` | Buy a credit pack (Stripe Checkout). |
+| `send_feedback` | Report a problem. |
 
-Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `account`, `all`.
+Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `account`, `feedback`, `all`.
 
 ## Platforms
 
