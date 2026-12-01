@@ -1,0 +1,3 @@
+goose configure → Add Extension → Remote Extension (Streamable HTTP)
+Name: SocialTap
+URL: https://socialtap.dev/mcp

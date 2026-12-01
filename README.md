@@ -13,7 +13,7 @@ Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, Chat
 
 Paste this into any agent and it sets itself up: `Read https://socialtap.dev/setup.md (with curl if you can run commands) and follow it to set up SocialTap for me.`
 
-In Claude Code, this repository is also a plugin: `/plugin marketplace add SocialTapDev/socialtap-mcp`, then `/plugin install socialtap@socialtap`.
+In Claude Code, this repository is also a plugin: `/plugin marketplace add SocialTapDev/socialtap-mcp`, then `/plugin install socialtap@socialtap`. It adds the server, the SocialTap skill and a slash command per workflow (`/socialtap:ad-monitoring`, `/socialtap:creator-discovery`, `/socialtap:analytics-dashboard`, `/socialtap:video-intelligence`, `/socialtap:brand-monitoring`, `/socialtap:creator-vetting`, `/socialtap:clipper-payouts`, `/socialtap:link-in-bio`, `/socialtap:reddit-monitoring`).
 
 ### Claude Code
 
@@ -102,6 +102,8 @@ Continue, choose "Sign in now", then Add.
 
 Sign in: choose Sign in now when you add the connector. On Team and Enterprise plans an owner adds it under Organization settings → Connectors (Add → Custom → Web), then each member clicks Connect under Customize → Connectors.
 
+[Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SocialTap&connectorUrl=https%3A%2F%2Fsocialtap.dev%2Fmcp)
+
 ### ChatGPT
 
 ```
@@ -151,14 +153,14 @@ gemini mcp add --transport http socialtap https://socialtap.dev/mcp
 
 Sign in: run `/mcp auth socialtap`.
 
-### Windsurf (Devin)
+### Devin (Desktop and CLI)
 
 ```shell
 devin mcp add -s user socialtap https://socialtap.dev/mcp
 devin mcp login socialtap
 ```
 
-([examples/windsurf-devin/add.sh](examples/windsurf-devin/add.sh))
+([examples/devin-desktop-and-cli/add.sh](examples/devin-desktop-and-cli/add.sh))
 
 Sign in: `devin mcp login socialtap` opens your browser.
 
@@ -196,6 +198,59 @@ Sign in: click Authenticate on the server in Cline's MCP Servers view. Your brow
 
 Sign in: your browser opens on the first connection.
 
+### Claude Desktop
+
+Most people add the Claude connector instead: it works in Claude Desktop too and signs in with your browser. Use the bundle or the config, which run the server on your computer, when you can't add a custom connector. The bundle asks for an API key when you install it: paste one and skip the CLI's sign-in.
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "socialtap",
+        "mcp"
+      ]
+    }
+  }
+}
+```
+
+([examples/claude-desktop/claude_desktop_config.json](examples/claude-desktop/claude_desktop_config.json))
+
+Sign in: run `npx socialtap login` once: the bridge signs in as the CLI does.
+
+[Download the Claude Desktop bundle](https://socialtap.dev/mcp/socialtap.mcpb)
+
+### Goose
+
+```
+goose configure → Add Extension → Remote Extension (Streamable HTTP)
+Name: SocialTap
+URL: https://socialtap.dev/mcp
+```
+
+([examples/goose/steps.txt](examples/goose/steps.txt))
+
+Sign in: Goose opens your browser the first time a tool needs it.
+
+### LM Studio
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/lm-studio/mcp.json](examples/lm-studio/mcp.json))
+
+Sign in: LM Studio opens your browser the first time a tool needs it.
+
 ### With an API key
 
 ```shell
@@ -226,12 +281,13 @@ What a client lists by default:
 | `get_playlist` | Public playlists and collections of posts curated by an account, with their title, owner, cover and post count. |
 | `search` | Search a platform by query for ads, advertisers, albums, businesses, channels, comments, communities, events, groups, hashtags, issues, jobs, places, playlists, podcasts, posts, products, profiles, repositories, sounds, suggestions, top or wiki_pages. |
 | `call_endpoint` | Call any endpoint by the ID find_endpoint gives (tiktok.sound_posts), with the arguments it gives: the data the other tools here don't cover. |
+| `batch` | For two or more links, handles or queries of one kind (three profiles, ten posts' comments): one call for all of them, instead of one call each. |
 | `search_docs` | Search the SocialTap docs (guides, the API reference, error codes, schemas, pricing) for a question or term: returns the best-matching sections with their page, a snippet and the path to read with read_doc. |
 | `read_doc` | Read one SocialTap docs page as Markdown: a path from search_docs or llms.txt (/docs/pagination/), or a full docs URL. |
 | `get_account` | Get the account, balance and calling key. |
 | `buy_credits` | Buy a credit pack (Stripe Checkout). |
 
-Add `?tools=all` to the server URL to list every tool, or name toolsets: `data`, `docs`, `jobs`, `account`, `all`.
+Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `account`, `all`.
 
 ## Platforms
 

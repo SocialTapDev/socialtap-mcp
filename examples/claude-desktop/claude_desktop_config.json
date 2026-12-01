@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "socialtap": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "socialtap",
+        "mcp"
+      ]
+    }
+  }
+}
