@@ -1,0 +1,39 @@
+{
+  "name": "socialtap",
+  "owner": {
+    "name": "SocialTap",
+    "email": "support@socialtap.dev"
+  },
+  "metadata": {
+    "description": "The SocialTap plugin for Claude Code.",
+    "version": "1.2142.1"
+  },
+  "plugins": [
+    {
+      "name": "socialtap",
+      "source": "./",
+      "description": "Live public social media data in Claude Code: posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 26 more platforms, in one schema. Runs on the hosted SocialTap MCP server with browser sign-in: no API key to paste.",
+      "version": "1.2142.1",
+      "author": {
+        "name": "SocialTap",
+        "email": "support@socialtap.dev"
+      },
+      "homepage": "https://socialtap.dev/mcp/",
+      "license": "MIT",
+      "keywords": [
+        "socialtap",
+        "social-media",
+        "social-media-api",
+        "linkedin",
+        "reddit",
+        "x",
+        "instagram",
+        "youtube",
+        "tiktok",
+        "facebook",
+        "mcp"
+      ],
+      "category": "data"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 [![SocialTap on Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.socialtap/mcp)
 
-Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 28 more platforms, read when your agent asks.
+Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 31 more platforms, read when your agent asks.
 
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
@@ -12,6 +12,8 @@ Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, Chat
 ## Connect
 
 Paste this into any agent and it sets itself up: `Read https://socialtap.dev/setup.md (with curl if you can run commands) and follow it to set up SocialTap for me.`
+
+In Claude Code, this repository is also a plugin: `/plugin marketplace add SocialTapDev/socialtap-mcp`, then `/plugin install socialtap@socialtap`.
 
 ### Claude Code
 
@@ -221,7 +223,8 @@ What a client lists by default:
 | `list_comments` | The comments of a post, a page per call: public comments and replies with their author, text, place in the thread, and like and reply counts. |
 | `get_transcript` | Timed transcripts of public videos: the platform's caption track, or speech-to-text on the audio when there is none. |
 | `get_engagement` | Engagement rate, average views, likes and comments, posting cadence and top post of an account, computed from recent posts the same way on every platform. |
-| `search` | Search a platform by query for ads, advertisers, albums, channels, comments, communities, events, groups, hashtags, issues, jobs, places, playlists, podcasts, posts, products, profiles, repositories, sounds, suggestions or top. |
+| `get_playlist` | Public playlists and collections of posts curated by an account, with their title, owner, cover and post count. |
+| `search` | Search a platform by query for ads, advertisers, albums, businesses, channels, comments, communities, events, groups, hashtags, issues, jobs, places, playlists, podcasts, posts, products, profiles, repositories, sounds, suggestions, top or wiki_pages. |
 | `call_endpoint` | Call any endpoint by the ID find_endpoint gives (tiktok.sound_posts), with the arguments it gives: the data the other tools here don't cover. |
 | `search_docs` | Search the SocialTap docs (guides, the API reference, error codes, schemas, pricing) for a question or term: returns the best-matching sections with their page, a snippet and the path to read with read_doc. |
 | `read_doc` | Read one SocialTap docs page as Markdown: a path from search_docs or llms.txt (/docs/pagination/), or a full docs URL. |
@@ -238,8 +241,8 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `data`,
 | [Reddit MCP](https://socialtap.dev/mcp/reddit/) | 10 | Posts, profiles, comments, transcripts and more |
 | [X (Twitter) MCP](https://socialtap.dev/mcp/x/) | 14 | Posts, profiles, comments, transcripts and more |
 | [Instagram MCP](https://socialtap.dev/mcp/instagram/) | 24 | Posts, profiles, comments, transcripts and more |
-| [YouTube MCP](https://socialtap.dev/mcp/youtube/) | 8 | Posts, profiles, comments, transcripts and more |
-| [TikTok MCP](https://socialtap.dev/mcp/tiktok/) | 28 | Posts, profiles, comments, transcripts and more |
+| [YouTube MCP](https://socialtap.dev/mcp/youtube/) | 18 | Posts, profiles, comments, transcripts and more |
+| [TikTok MCP](https://socialtap.dev/mcp/tiktok/) | 29 | Posts, profiles, comments, transcripts and more |
 | [Facebook MCP](https://socialtap.dev/mcp/facebook/) | 20 | Posts, profiles, advertisers, comments and more |
 | [Threads MCP](https://socialtap.dev/mcp/threads/) | 5 | Posts, profiles and comments |
 | [GitHub MCP](https://socialtap.dev/mcp/github/) | 18 | Profiles, comments, repositories, issues and more |
@@ -247,7 +250,9 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `data`,
 | [Hacker News MCP](https://socialtap.dev/mcp/hackernews/) | 10 | Stories, users, comments and jobs |
 | [Amazon MCP](https://socialtap.dev/mcp/amazon/) | 10 | Posts, profiles, playlists, products and more |
 | [Apple Music MCP](https://socialtap.dev/mcp/applemusic/) | 7 | Tracks, artists, playlists and albums |
+| [Fandom MCP](https://socialtap.dev/mcp/fandom/) | 10 | Posts, comments, wikis, wiki pages and more |
 | [Pinterest MCP](https://socialtap.dev/mcp/pinterest/) | 10 | Pins, profiles, boards, topics and more |
+| [Cosmos MCP](https://socialtap.dev/mcp/cosmos/) | 7 | Posts, profiles and collections |
 | [Rumble MCP](https://socialtap.dev/mcp/rumble/) | 7 | Posts, profiles, comments, transcripts and more |
 | [Google Ads Transparency Center MCP](https://socialtap.dev/mcp/google/) | 4 | Advertisers, ads and suggestions |
 | [Bluesky MCP](https://socialtap.dev/mcp/bluesky/) | 5 | Posts, profiles and comments |
@@ -264,6 +269,7 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `data`,
 | [Linkme MCP](https://socialtap.dev/mcp/linkme/) | 1 | Profiles |
 | [Linktree MCP](https://socialtap.dev/mcp/linktree/) | 1 | Profiles |
 | [Pillar MCP](https://socialtap.dev/mcp/pillar/) | 1 | Pages |
+| [Yelp MCP](https://socialtap.dev/mcp/yelp/) | 1 | Web results |
 
 ## Example
 
