@@ -284,11 +284,16 @@ What a client lists by default:
 | `batch` | For two or more links, handles or queries of one kind (three profiles, ten posts' comments): one call for all of them, instead of one call each. |
 | `search_docs` | Search the SocialTap docs (guides, the API reference, error codes, schemas, pricing) for a question or term: returns the best-matching sections with their page, a snippet and the path to read with read_doc. |
 | `read_doc` | Read one SocialTap docs page as Markdown: a path from search_docs or llms.txt (/docs/pagination/), or a full docs URL. |
+| `create_monitor` | Create a monitor. |
+| `list_monitors` | List monitors, newest first. |
+| `list_monitor_changes` | List what a monitor found, newest first. |
+| `update_monitor` | Update, pause or resume a monitor. |
+| `delete_monitor` | Delete a monitor. |
 | `get_account` | Get the account, balance and calling key. |
 | `buy_credits` | Buy a credit pack (Stripe Checkout). |
 | `send_feedback` | Report a problem. |
 
-Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `account`, `feedback`, `all`.
+Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `monitors`, `account`, `feedback`, `all`.
 
 ## Platforms
 
