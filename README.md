@@ -318,6 +318,7 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | [Rumble MCP](https://socialtap.dev/mcp/rumble/) | 7 | Posts, profiles, comments, transcripts and more |
 | [Google Ads Transparency Center MCP](https://socialtap.dev/mcp/google/) | 4 | Advertisers, ads and suggestions |
 | [Bluesky MCP](https://socialtap.dev/mcp/bluesky/) | 5 | Posts, profiles and comments |
+| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 5 | Posts, places and reviews |
 | [Twitch MCP](https://socialtap.dev/mcp/twitch/) | 5 | Videos, profiles, transcripts and livestreams |
 | [Telegram MCP](https://socialtap.dev/mcp/telegram/) | 4 | Posts, channels and web results |
 | [TikTok Shop MCP](https://socialtap.dev/mcp/tiktokshop/) | 4 | Products and reviews |
@@ -325,7 +326,6 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | [Snapchat MCP](https://socialtap.dev/mcp/snapchat/) | 3 | Spotlights, profiles and comments |
 | [SoundCloud MCP](https://socialtap.dev/mcp/soundcloud/) | 3 | Tracks and artists |
 | [Truth Social MCP](https://socialtap.dev/mcp/truthsocial/) | 3 | Posts and profiles |
-| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 2 | Places and reviews |
 | [Kick MCP](https://socialtap.dev/mcp/kick/) | 2 | Posts and transcripts |
 | [Komi MCP](https://socialtap.dev/mcp/komi/) | 1 | Pages |
 | [Lnk.Bio MCP](https://socialtap.dev/mcp/linkbio/) | 1 | Profiles |
