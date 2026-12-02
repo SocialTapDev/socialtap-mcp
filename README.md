@@ -2,7 +2,7 @@
 
 [![SocialTap on Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.socialtap/mcp)
 
-Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 31 more platforms, read when your agent asks.
+Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 32 more platforms, read when your agent asks.
 
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
@@ -320,6 +320,7 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | [Snapchat MCP](https://socialtap.dev/mcp/snapchat/) | 3 | Spotlights, profiles and comments |
 | [SoundCloud MCP](https://socialtap.dev/mcp/soundcloud/) | 3 | Tracks and artists |
 | [Truth Social MCP](https://socialtap.dev/mcp/truthsocial/) | 3 | Posts and profiles |
+| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 2 | Places and reviews |
 | [Kick MCP](https://socialtap.dev/mcp/kick/) | 2 | Posts and transcripts |
 | [Komi MCP](https://socialtap.dev/mcp/komi/) | 1 | Pages |
 | [Lnk.Bio MCP](https://socialtap.dev/mcp/linkbio/) | 1 | Profiles |
