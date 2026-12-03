@@ -7,7 +7,7 @@ Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, Chat
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
 - **Read-only:** every data tool reads public data. It never posts or acts as anyone.
-- **Docs:** [socialtap.dev/mcp](https://socialtap.dev/mcp/) · [For AI agents](https://socialtap.dev/docs/agents/) · [llms.txt](https://socialtap.dev/llms.txt)
+- **Docs:** [socialtap.dev/mcp](https://socialtap.dev/mcp/?ref=gh-socialtap-mcp) · [For AI agents](https://socialtap.dev/docs/agents/?ref=gh-socialtap-mcp) · [llms.txt](https://socialtap.dev/llms.txt)
 
 ## Connect
 
@@ -299,40 +299,40 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 
 | Platform | Tools | Data |
 | --- | ---: | --- |
-| [LinkedIn MCP](https://socialtap.dev/mcp/linkedin/) | 18 | Posts, profiles, comments, transcripts and more |
-| [Reddit MCP](https://socialtap.dev/mcp/reddit/) | 10 | Posts, profiles, comments, transcripts and more |
-| [X (Twitter) MCP](https://socialtap.dev/mcp/x/) | 14 | Posts, profiles, comments, transcripts and more |
-| [Instagram MCP](https://socialtap.dev/mcp/instagram/) | 24 | Posts, profiles, comments, transcripts and more |
-| [YouTube MCP](https://socialtap.dev/mcp/youtube/) | 18 | Posts, profiles, comments, transcripts and more |
-| [TikTok MCP](https://socialtap.dev/mcp/tiktok/) | 29 | Posts, profiles, comments, transcripts and more |
-| [Facebook MCP](https://socialtap.dev/mcp/facebook/) | 20 | Posts, profiles, advertisers, comments and more |
-| [Threads MCP](https://socialtap.dev/mcp/threads/) | 5 | Posts, profiles and comments |
-| [GitHub MCP](https://socialtap.dev/mcp/github/) | 18 | Profiles, comments, repositories, issues and more |
-| [Spotify MCP](https://socialtap.dev/mcp/spotify/) | 8 | Tracks, artists, playlists, albums and more |
-| [Hacker News MCP](https://socialtap.dev/mcp/hackernews/) | 10 | Stories, users, comments and jobs |
-| [Amazon MCP](https://socialtap.dev/mcp/amazon/) | 10 | Posts, profiles, playlists, products and more |
-| [Apple Music MCP](https://socialtap.dev/mcp/applemusic/) | 7 | Tracks, artists, playlists and albums |
-| [Fandom MCP](https://socialtap.dev/mcp/fandom/) | 10 | Posts, comments, wikis, wiki pages and more |
-| [Pinterest MCP](https://socialtap.dev/mcp/pinterest/) | 10 | Pins, profiles, boards, topics and more |
-| [Cosmos MCP](https://socialtap.dev/mcp/cosmos/) | 7 | Posts, profiles and collections |
-| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 8 | Posts, contributors, places and reviews |
-| [Rumble MCP](https://socialtap.dev/mcp/rumble/) | 7 | Posts, profiles, comments, transcripts and more |
-| [Google Ads Transparency Center MCP](https://socialtap.dev/mcp/google/) | 4 | Advertisers, ads and suggestions |
-| [Bluesky MCP](https://socialtap.dev/mcp/bluesky/) | 5 | Posts, profiles and comments |
-| [Twitch MCP](https://socialtap.dev/mcp/twitch/) | 5 | Videos, profiles, transcripts and livestreams |
-| [Telegram MCP](https://socialtap.dev/mcp/telegram/) | 4 | Posts, channels and web results |
-| [TikTok Shop MCP](https://socialtap.dev/mcp/tiktokshop/) | 4 | Products and reviews |
-| [Kwai MCP](https://socialtap.dev/mcp/kwai/) | 3 | Posts and profiles |
-| [Snapchat MCP](https://socialtap.dev/mcp/snapchat/) | 3 | Spotlights, profiles and comments |
-| [SoundCloud MCP](https://socialtap.dev/mcp/soundcloud/) | 3 | Tracks and artists |
-| [Truth Social MCP](https://socialtap.dev/mcp/truthsocial/) | 3 | Posts and profiles |
-| [Kick MCP](https://socialtap.dev/mcp/kick/) | 2 | Posts and transcripts |
-| [Komi MCP](https://socialtap.dev/mcp/komi/) | 1 | Pages |
-| [Lnk.Bio MCP](https://socialtap.dev/mcp/linkbio/) | 1 | Profiles |
-| [Linkme MCP](https://socialtap.dev/mcp/linkme/) | 1 | Profiles |
-| [Linktree MCP](https://socialtap.dev/mcp/linktree/) | 1 | Profiles |
-| [Pillar MCP](https://socialtap.dev/mcp/pillar/) | 1 | Pages |
-| [Yelp MCP](https://socialtap.dev/mcp/yelp/) | 1 | Web results |
+| [LinkedIn MCP](https://socialtap.dev/mcp/linkedin/?ref=gh-socialtap-mcp) | 18 | Posts, profiles, comments, transcripts and more |
+| [Reddit MCP](https://socialtap.dev/mcp/reddit/?ref=gh-socialtap-mcp) | 10 | Posts, profiles, comments, transcripts and more |
+| [X (Twitter) MCP](https://socialtap.dev/mcp/x/?ref=gh-socialtap-mcp) | 14 | Posts, profiles, comments, transcripts and more |
+| [Instagram MCP](https://socialtap.dev/mcp/instagram/?ref=gh-socialtap-mcp) | 24 | Posts, profiles, comments, transcripts and more |
+| [YouTube MCP](https://socialtap.dev/mcp/youtube/?ref=gh-socialtap-mcp) | 18 | Posts, profiles, comments, transcripts and more |
+| [TikTok MCP](https://socialtap.dev/mcp/tiktok/?ref=gh-socialtap-mcp) | 29 | Posts, profiles, comments, transcripts and more |
+| [Facebook MCP](https://socialtap.dev/mcp/facebook/?ref=gh-socialtap-mcp) | 20 | Posts, profiles, advertisers, comments and more |
+| [Threads MCP](https://socialtap.dev/mcp/threads/?ref=gh-socialtap-mcp) | 5 | Posts, profiles and comments |
+| [GitHub MCP](https://socialtap.dev/mcp/github/?ref=gh-socialtap-mcp) | 18 | Profiles, comments, repositories, issues and more |
+| [Spotify MCP](https://socialtap.dev/mcp/spotify/?ref=gh-socialtap-mcp) | 8 | Tracks, artists, playlists, albums and more |
+| [Hacker News MCP](https://socialtap.dev/mcp/hackernews/?ref=gh-socialtap-mcp) | 10 | Stories, users, comments and jobs |
+| [Amazon MCP](https://socialtap.dev/mcp/amazon/?ref=gh-socialtap-mcp) | 10 | Posts, profiles, playlists, products and more |
+| [Apple Music MCP](https://socialtap.dev/mcp/applemusic/?ref=gh-socialtap-mcp) | 7 | Tracks, artists, playlists and albums |
+| [Fandom MCP](https://socialtap.dev/mcp/fandom/?ref=gh-socialtap-mcp) | 10 | Posts, comments, wikis, wiki pages and more |
+| [Pinterest MCP](https://socialtap.dev/mcp/pinterest/?ref=gh-socialtap-mcp) | 10 | Pins, profiles, boards, topics and more |
+| [Cosmos MCP](https://socialtap.dev/mcp/cosmos/?ref=gh-socialtap-mcp) | 7 | Posts, profiles and collections |
+| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/?ref=gh-socialtap-mcp) | 8 | Posts, contributors, places and reviews |
+| [Rumble MCP](https://socialtap.dev/mcp/rumble/?ref=gh-socialtap-mcp) | 7 | Posts, profiles, comments, transcripts and more |
+| [Google Ads Transparency Center MCP](https://socialtap.dev/mcp/google/?ref=gh-socialtap-mcp) | 4 | Advertisers, ads and suggestions |
+| [Bluesky MCP](https://socialtap.dev/mcp/bluesky/?ref=gh-socialtap-mcp) | 5 | Posts, profiles and comments |
+| [Twitch MCP](https://socialtap.dev/mcp/twitch/?ref=gh-socialtap-mcp) | 5 | Videos, profiles, transcripts and livestreams |
+| [Telegram MCP](https://socialtap.dev/mcp/telegram/?ref=gh-socialtap-mcp) | 4 | Posts, channels and web results |
+| [TikTok Shop MCP](https://socialtap.dev/mcp/tiktokshop/?ref=gh-socialtap-mcp) | 4 | Products and reviews |
+| [Kwai MCP](https://socialtap.dev/mcp/kwai/?ref=gh-socialtap-mcp) | 3 | Posts and profiles |
+| [Snapchat MCP](https://socialtap.dev/mcp/snapchat/?ref=gh-socialtap-mcp) | 3 | Spotlights, profiles and comments |
+| [SoundCloud MCP](https://socialtap.dev/mcp/soundcloud/?ref=gh-socialtap-mcp) | 3 | Tracks and artists |
+| [Truth Social MCP](https://socialtap.dev/mcp/truthsocial/?ref=gh-socialtap-mcp) | 3 | Posts and profiles |
+| [Kick MCP](https://socialtap.dev/mcp/kick/?ref=gh-socialtap-mcp) | 2 | Posts and transcripts |
+| [Komi MCP](https://socialtap.dev/mcp/komi/?ref=gh-socialtap-mcp) | 1 | Pages |
+| [Lnk.Bio MCP](https://socialtap.dev/mcp/linkbio/?ref=gh-socialtap-mcp) | 1 | Profiles |
+| [Linkme MCP](https://socialtap.dev/mcp/linkme/?ref=gh-socialtap-mcp) | 1 | Profiles |
+| [Linktree MCP](https://socialtap.dev/mcp/linktree/?ref=gh-socialtap-mcp) | 1 | Profiles |
+| [Pillar MCP](https://socialtap.dev/mcp/pillar/?ref=gh-socialtap-mcp) | 1 | Pages |
+| [Yelp MCP](https://socialtap.dev/mcp/yelp/?ref=gh-socialtap-mcp) | 1 | Web results |
 
 ## Example
 
@@ -388,7 +388,7 @@ and reads a recorded answer like this one (long text and lists shortened):
 
 ## Pricing
 
-A tool call costs what the same API request costs, from 1 credit. Failed requests are free. Every account starts with 100 free credits. Listing the tools, `find_endpoint` and the docs tools are free and need no account. [Pricing](https://socialtap.dev/pricing/).
+A tool call costs what the same API request costs, from 1 credit. Failed requests are free. Every account starts with 100 free credits. Listing the tools, `find_endpoint` and the docs tools are free and need no account. [Pricing](https://socialtap.dev/pricing/?ref=gh-socialtap-mcp).
 
 ## MCP Registry
 
@@ -398,9 +398,9 @@ Also listed on [Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp) and [R
 
 ## Without MCP
 
-The same data is a REST API with one key and one JSON schema: [socialtap.dev/apis](https://socialtap.dev/apis/).
+The same data is a REST API with one key and one JSON schema: [socialtap.dev/apis](https://socialtap.dev/apis/?ref=gh-socialtap-mcp).
 
-SDKs: [Go](https://github.com/SocialTapDev/socialtap-go) · [Python](https://github.com/SocialTapDev/socialtap-python) · [TypeScript](https://github.com/SocialTapDev/socialtap-node).
+SDKs: [TypeScript](https://github.com/SocialTapDev/socialtap-node) · [Python](https://github.com/SocialTapDev/socialtap-python) · [Go](https://github.com/SocialTapDev/socialtap-go).
 
 Agent Skill for coding agents: [github.com/SocialTapDev/skills](https://github.com/SocialTapDev/skills).
 
