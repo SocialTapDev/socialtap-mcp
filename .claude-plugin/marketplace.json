@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "The SocialTap plugin for Claude Code.",
-    "version": "1.2280.1"
+    "version": "1.2620.1"
   },
   "plugins": [
     {
       "name": "socialtap",
       "source": "./",
       "description": "Live public social media data in Claude Code: posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 27 more platforms, in one schema. Runs on the hosted SocialTap MCP server with browser sign-in: no API key to paste. Adds the SocialTap skill and a slash command for each workflow, such as /socialtap:ad-monitoring.",
-      "version": "1.2280.1",
+      "version": "1.2620.1",
       "author": {
         "name": "SocialTap",
         "email": "support@socialtap.dev"
