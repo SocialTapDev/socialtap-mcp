@@ -315,10 +315,10 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | [Fandom MCP](https://socialtap.dev/mcp/fandom/) | 10 | Posts, comments, wikis, wiki pages and more |
 | [Pinterest MCP](https://socialtap.dev/mcp/pinterest/) | 10 | Pins, profiles, boards, topics and more |
 | [Cosmos MCP](https://socialtap.dev/mcp/cosmos/) | 7 | Posts, profiles and collections |
+| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 8 | Posts, contributors, places and reviews |
 | [Rumble MCP](https://socialtap.dev/mcp/rumble/) | 7 | Posts, profiles, comments, transcripts and more |
 | [Google Ads Transparency Center MCP](https://socialtap.dev/mcp/google/) | 4 | Advertisers, ads and suggestions |
 | [Bluesky MCP](https://socialtap.dev/mcp/bluesky/) | 5 | Posts, profiles and comments |
-| [Google Maps MCP](https://socialtap.dev/mcp/googlemaps/) | 5 | Posts, places and reviews |
 | [Twitch MCP](https://socialtap.dev/mcp/twitch/) | 5 | Videos, profiles, transcripts and livestreams |
 | [Telegram MCP](https://socialtap.dev/mcp/telegram/) | 4 | Posts, channels and web results |
 | [TikTok Shop MCP](https://socialtap.dev/mcp/tiktokshop/) | 4 | Products and reviews |
