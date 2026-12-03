@@ -2,7 +2,7 @@
 
 [![SocialTap on Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.socialtap/mcp)
 
-Live public social media data for Claude Code, Codex, Cursor, Grok, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 32 more platforms, read when your agent asks.
+Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 32 more platforms, read when your agent asks.
 
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
@@ -56,7 +56,7 @@ url = "https://socialtap.dev/mcp"
 
 Sign in: `codex mcp login socialtap` opens your browser.
 
-### Cursor
+### Grok Build (formerly Cursor)
 
 ```json
 {
@@ -68,26 +68,26 @@ Sign in: `codex mcp login socialtap` opens your browser.
 }
 ```
 
-([examples/cursor/mcp.json](examples/cursor/mcp.json))
+([examples/grok-build/mcp.json](examples/grok-build/mcp.json))
 
-Sign in: sign in from the server's entry in Cursor Settings. Your browser opens.
+Sign in: open Customize in the sidebar and sign in from the server's entry. Your browser opens.
 
-### Grok Build
+### Grok Build TUI
 
 ```shell
 grok mcp add --transport http socialtap https://socialtap.dev/mcp
 ```
 
-([examples/grok-build/add.sh](examples/grok-build/add.sh))
+([examples/grok-build-tui/add.sh](examples/grok-build-tui/add.sh))
 
 ```toml
 [mcp_servers.socialtap]
 url = "https://socialtap.dev/mcp"
 ```
 
-([examples/grok-build/config.toml](examples/grok-build/config.toml))
+([examples/grok-build-tui/config.toml](examples/grok-build-tui/config.toml))
 
-Sign in: run `/mcps`, select `socialtap` and press `i` to authenticate. Your browser opens.
+Sign in: run `grok mcp login socialtap`. Your browser opens.
 
 ### Claude (claude.ai and Desktop)
 
