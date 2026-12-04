@@ -1,8 +1,8 @@
 {
   "name": "socialtap",
   "displayName": "SocialTap",
-  "version": "1.2620.1",
-  "description": "Live public social media data in Grok Build and Grok Bot: posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 27 more platforms, in one schema. Runs on the hosted SocialTap MCP server with browser sign-in: no API key to paste.",
+  "version": "1.2642.1",
+  "description": "Live public social media data in Grok Build and Grok Bot: posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 28 more platforms, in one schema. Runs on the hosted SocialTap MCP server with browser sign-in: no API key to paste.",
   "author": {
     "name": "SocialTap",
     "email": "support@socialtap.dev"
