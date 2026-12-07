@@ -161,9 +161,33 @@ Connect.
 
 Sign in: Le Chat finds the sign-in when you click Connect and opens it. Your browser opens.
 
+### Antigravity
+
+The Antigravity IDE reads the same file (… → MCP Servers → Manage MCP Servers → View raw config). In the Antigravity app, sign in under Customizations → Installed → MCP Servers → Authenticate.
+
+```shell
+agy mcp add --type http socialtap https://socialtap.dev/mcp
+```
+
+([examples/antigravity/add.sh](examples/antigravity/add.sh))
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "serverUrl": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/antigravity/mcp_config.json](examples/antigravity/mcp_config.json))
+
+Sign in: run `/mcp`, choose `socialtap` (Auth Needed) and Authenticate. Your browser opens: paste the code it shows back in the terminal.
+
 ### Gemini CLI
 
-The extension adds the server and keeps it up to date. To add the server alone: `gemini mcp add --transport http socialtap https://socialtap.dev/mcp`.
+Personal Google accounts moved to Antigravity. Gemini CLI still serves business plans and paid API keys. The extension adds the server and keeps it up to date. To add the server alone: `gemini mcp add --transport http socialtap https://socialtap.dev/mcp`.
 
 ```shell
 gemini extensions install https://github.com/SocialTapDev/socialtap-mcp --auto-update --consent
@@ -435,6 +459,8 @@ codex mcp add socialtap --url https://socialtap.dev/mcp --bearer-token-env-var S
 
 grok mcp add --transport http socialtap https://socialtap.dev/mcp \
   --header 'Authorization: Bearer ${SOCIALTAP_API_KEY}'
+
+agy mcp add --type http -H "Authorization: Bearer $SOCIALTAP_API_KEY" socialtap https://socialtap.dev/mcp
 ```
 
 ([examples/with-an-api-key/add.sh](examples/with-an-api-key/add.sh))
