@@ -290,7 +290,7 @@ What a client lists by default:
 | `update_monitor` | Update, pause or resume a monitor. |
 | `delete_monitor` | Delete a monitor. |
 | `get_account` | Get the account, balance and calling key. |
-| `buy_credits` | Buy a credit pack (Stripe Checkout). |
+| `buy_credits` | Get a link to buy credits. |
 | `send_feedback` | Report a problem. |
 
 Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `monitors`, `account`, `feedback`, `all`.
