@@ -17,6 +17,8 @@ In Claude Code, this repository is also a plugin: `/plugin marketplace add Socia
 
 ### Claude Code
 
+Signed in to Claude Code with a paid claude.ai plan? `claude mcp add --web socialtap https://socialtap.dev/mcp` adds the Claude connector instead, so one sign-in covers Claude and Claude Code.
+
 ```shell
 claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
 ```
@@ -39,6 +41,8 @@ claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
 Sign in: `claude mcp login socialtap` opens your browser (or run `/mcp`, choose `socialtap` and Authenticate). Until then its tools answer that you need to sign in.
 
 ### Codex
+
+The Codex app and IDE extension read the same config: the command adds it to all three.
 
 ```shell
 codex mcp add socialtap --url https://socialtap.dev/mcp
@@ -131,10 +135,38 @@ URL: https://socialtap.dev/mcp
 
 Sign in: sign in when the connector asks. Your browser opens.
 
+### Perplexity
+
+```
+Plugins (in the sidebar) → Add custom → Add MCP connector → Remote
+Name: SocialTap
+URL: https://socialtap.dev/mcp
+Accept the notice, then Add.
+```
+
+([examples/perplexity/steps.txt](examples/perplexity/steps.txt))
+
+Sign in: click the connector's card to sign in. Your browser opens. In an organization an admin adds it, or allows members to.
+
+### Le Chat (Mistral)
+
+```
+Intelligence → Connectors → + Add Connector → Custom MCP Connector
+Name: socialtap
+Server URL: https://socialtap.dev/mcp
+Connect.
+```
+
+([examples/le-chat-mistral/steps.txt](examples/le-chat-mistral/steps.txt))
+
+Sign in: Le Chat finds the sign-in when you click Connect and opens it. Your browser opens.
+
 ### Gemini CLI
 
+The extension adds the server and keeps it up to date. To add the server alone: `gemini mcp add --transport http socialtap https://socialtap.dev/mcp`.
+
 ```shell
-gemini mcp add --transport http socialtap https://socialtap.dev/mcp
+gemini extensions install https://github.com/SocialTapDev/socialtap-mcp --auto-update --consent
 ```
 
 ([examples/gemini-cli/add.sh](examples/gemini-cli/add.sh))
@@ -151,7 +183,7 @@ gemini mcp add --transport http socialtap https://socialtap.dev/mcp
 
 ([examples/gemini-cli/settings.json](examples/gemini-cli/settings.json))
 
-Sign in: run `/mcp auth socialtap`.
+Sign in: start a new session and run `/mcp auth socialtap`. Your browser opens.
 
 ### Devin (Desktop and CLI)
 
@@ -183,6 +215,12 @@ Sign in: click Authenticate on the server in Cline's MCP Servers view. Your brow
 
 ### VS Code
 
+```shell
+code --add-mcp '{"name":"socialtap","type":"http","url":"https://socialtap.dev/mcp"}'
+```
+
+([examples/vs-code/add.sh](examples/vs-code/add.sh))
+
 ```json
 {
   "servers": {
@@ -196,7 +234,7 @@ Sign in: click Authenticate on the server in Cline's MCP Servers view. Your brow
 
 ([examples/vs-code/mcp.json](examples/vs-code/mcp.json))
 
-Sign in: your browser opens on the first connection.
+Sign in: start the server from its entry (MCP: List Servers) and choose Authenticate when it asks. Your browser opens.
 
 ### Claude Desktop
 
@@ -250,6 +288,142 @@ Sign in: Goose opens your browser the first time a tool needs it.
 ([examples/lm-studio/mcp.json](examples/lm-studio/mcp.json))
 
 Sign in: LM Studio opens your browser the first time a tool needs it.
+
+### OpenCode
+
+```shell
+opencode mcp add socialtap --url https://socialtap.dev/mcp --global
+opencode mcp auth socialtap
+```
+
+([examples/opencode/add.sh](examples/opencode/add.sh))
+
+Sign in: `opencode mcp auth socialtap` opens your browser (or `/mcps` inside OpenCode).
+
+### Amp
+
+```shell
+amp mcp add socialtap https://socialtap.dev/mcp
+```
+
+([examples/amp/add.sh](examples/amp/add.sh))
+
+Sign in: Amp opens your browser when it next starts, or run `amp mcp oauth login socialtap`.
+
+### Factory Droid
+
+```shell
+droid mcp add socialtap https://socialtap.dev/mcp --type http
+```
+
+([examples/factory-droid/add.sh](examples/factory-droid/add.sh))
+
+Sign in: run `droid mcp auth` (or `/mcp` in Droid). Your browser opens.
+
+### Kiro
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/kiro/~/.kiro/settings/mcp.json](examples/kiro/~/.kiro/settings/mcp.json))
+
+Sign in: Kiro opens your browser when it first connects.
+
+### Zed
+
+```json
+{
+  "context_servers": {
+    "socialtap": {
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/zed/settings.json](examples/zed/settings.json))
+
+Sign in: Zed asks you to sign in when the server connects. Your browser opens.
+
+### Warp
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/warp-settings-agents-mcp-servers-add/config.json](examples/warp-settings-agents-mcp-servers-add/config.json))
+
+Sign in: click Start on the server. Your browser opens.
+
+### Kilo Code
+
+```json
+{
+  "mcp": {
+    "socialtap": {
+      "type": "remote",
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/kilo-code/~/.config/kilo/kilo.jsonc](examples/kilo-code/~/.config/kilo/kilo.jsonc))
+
+Sign in: Kilo opens your browser when it first connects.
+
+### Junie (JetBrains)
+
+```json
+{
+  "mcpServers": {
+    "socialtap": {
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}
+```
+
+([examples/junie-jetbrains/~/.junie/mcp/mcp.json](examples/junie-jetbrains/~/.junie/mcp/mcp.json))
+
+Sign in: run `/mcp`, open the server's menu and choose Authorize. Your browser opens.
+
+### Hermes Agent
+
+```shell
+hermes mcp add socialtap --url https://socialtap.dev/mcp --auth oauth
+```
+
+([examples/hermes-agent/add.sh](examples/hermes-agent/add.sh))
+
+Sign in: the command opens your browser. Later, `hermes mcp login socialtap`, then `/reload mcp` in a session that is open.
+
+### Raycast
+
+```
+Raycast → Install MCP Server
+Name: SocialTap
+Transport: HTTP
+URL: https://socialtap.dev/mcp
+Install (⌘↵).
+```
+
+([examples/raycast/steps.txt](examples/raycast/steps.txt))
+
+Sign in: choose Sign In when Raycast asks. Your browser opens.
 
 ### With an API key
 

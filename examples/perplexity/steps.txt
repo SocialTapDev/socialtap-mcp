@@ -1,0 +1,4 @@
+Plugins (in the sidebar) → Add custom → Add MCP connector → Remote
+Name: SocialTap
+URL: https://socialtap.dev/mcp
+Accept the notice, then Add.

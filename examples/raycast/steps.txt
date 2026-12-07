@@ -1,0 +1,5 @@
+Raycast → Install MCP Server
+Name: SocialTap
+Transport: HTTP
+URL: https://socialtap.dev/mcp
+Install (⌘↵).

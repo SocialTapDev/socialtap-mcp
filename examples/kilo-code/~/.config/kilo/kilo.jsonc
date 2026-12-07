@@ -1,0 +1,8 @@
+{
+  "mcp": {
+    "socialtap": {
+      "type": "remote",
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
+}

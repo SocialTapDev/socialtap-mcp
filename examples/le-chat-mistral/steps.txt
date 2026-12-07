@@ -1,0 +1,4 @@
+Intelligence → Connectors → + Add Connector → Custom MCP Connector
+Name: socialtap
+Server URL: https://socialtap.dev/mcp
+Connect.

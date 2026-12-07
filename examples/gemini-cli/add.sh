@@ -1,1 +1,1 @@
-gemini mcp add --transport http socialtap https://socialtap.dev/mcp
+gemini extensions install https://github.com/SocialTapDev/socialtap-mcp --auto-update --consent
