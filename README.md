@@ -603,7 +603,7 @@ The same data is a REST API with one key and one JSON schema: [socialtap.dev/api
 
 SDKs: [TypeScript](https://github.com/SocialTapDev/socialtap-node) · [Python](https://github.com/SocialTapDev/socialtap-python) · [Go](https://github.com/SocialTapDev/socialtap-go).
 
-Agent Skill for coding agents: [github.com/SocialTapDev/skills](https://github.com/SocialTapDev/skills).
+Agent Skills for coding agents: `npx skills add SocialTapDev/skills` ([github.com/SocialTapDev/skills](https://github.com/SocialTapDev/skills)).
 
 ---
 
