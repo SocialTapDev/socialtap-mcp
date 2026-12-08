@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "socialtap",
+  "version": "1.2655.1",
+  "description": "Live public social media data for your agent: posts, profiles, comments, transcripts and ads from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 28 more platforms, in one schema. Runs on the hosted SocialTap MCP server with browser sign-in: no API key to paste. Adds the SocialTap skill and one for each workflow, such as ad-monitoring.",
+  "author": {
+    "name": "SocialTap",
+    "email": "support@socialtap.dev"
+  },
+  "homepage": "https://socialtap.dev/mcp/",
+  "repository": "https://github.com/SocialTapDev/socialtap-mcp",
+  "license": "MIT",
+  "keywords": [
+    "socialtap",
+    "social-media",
+    "social-media-api",
+    "linkedin",
+    "reddit",
+    "x",
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "mcp"
+  ]
+}
