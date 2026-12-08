@@ -23,5 +23,10 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://socialtap.dev/privacy/",
-  "mcpServers": "./mcp.json"
+  "mcpServers": {
+    "socialtap": {
+      "type": "http",
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
 }

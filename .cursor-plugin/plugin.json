@@ -36,5 +36,10 @@
     "marketing",
     "mcp"
   ],
-  "mcpServers": "./mcp.json"
+  "mcpServers": {
+    "socialtap": {
+      "type": "http",
+      "url": "https://socialtap.dev/mcp"
+    }
+  }
 }
