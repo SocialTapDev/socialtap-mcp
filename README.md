@@ -491,7 +491,7 @@ What a client lists by default:
 | `delete_monitor` | Delete a monitor. |
 | `get_account` | Get the account, balance and calling key. |
 | `buy_credits` | Get a link to buy credits. |
-| `send_feedback` | Report a problem. |
+| `send_feedback` | Report a problem or request a feature. |
 
 Add `?tools=all` to the server URL to list every tool, or name toolsets: `minimal`, `data`, `docs`, `jobs`, `monitors`, `account`, `feedback`, `all`.
 
