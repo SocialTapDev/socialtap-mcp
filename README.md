@@ -13,7 +13,7 @@ Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGP
 
 Paste this into any agent and it sets itself up: `Read https://socialtap.dev/setup.md (with curl if you can run commands) and follow it to set up SocialTap for me.`
 
-In Claude Code, this repository is also a plugin: `/plugin marketplace add SocialTapDev/socialtap-mcp`, then `/plugin install socialtap@socialtap`. It adds the server, the SocialTap skill and a slash command per workflow (`/socialtap:ad-monitoring`, `/socialtap:creator-discovery`, `/socialtap:analytics-dashboard`, `/socialtap:video-intelligence`, `/socialtap:brand-monitoring`, `/socialtap:creator-vetting`, `/socialtap:clipper-payouts`, `/socialtap:link-in-bio`, `/socialtap:reddit-monitoring`).
+In Claude Code, this repository is also a plugin: `/plugin marketplace add SocialTapDev/socialtap-mcp`, then `/plugin install socialtap@socialtap`. It adds the server, the SocialTap skill and a slash command per workflow (`/socialtap:ad-monitoring`, `/socialtap:trend-discovery`, `/socialtap:creator-discovery`, `/socialtap:brand-monitoring`, `/socialtap:competitor-analysis`, `/socialtap:social-media-audit`, `/socialtap:outlier-posts`, `/socialtap:viral-hooks`, `/socialtap:customer-research`, `/socialtap:video-intelligence`, `/socialtap:analytics-dashboard`, `/socialtap:product-research`, `/socialtap:comment-mining`, `/socialtap:creator-vetting`, `/socialtap:reddit-monitoring`, `/socialtap:content-repurposing`, `/socialtap:clipper-payouts`, `/socialtap:link-in-bio`).
 
 ### Claude Code
 
@@ -619,7 +619,7 @@ The same data is a REST API with one key and one JSON schema: [socialtap.dev/api
 
 SDKs: [TypeScript](https://github.com/SocialTapDev/socialtap-node) · [Python](https://github.com/SocialTapDev/socialtap-python) · [Go](https://github.com/SocialTapDev/socialtap-go).
 
-Agent Skills for coding agents: `npx skills add SocialTapDev/skills` ([github.com/SocialTapDev/skills](https://github.com/SocialTapDev/skills)).
+Agent Skills for coding agents: `npx skills add SocialTapDev/social-media-skills` ([github.com/SocialTapDev/social-media-skills](https://github.com/SocialTapDev/social-media-skills)).
 
 ---
 

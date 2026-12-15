@@ -3,17 +3,7 @@ description: "Catch what people say about a brand across TikTok, Instagram, Thre
 argument-hint: "<brand, product and common misspellings> <how often>"
 ---
 
-Set up monitoring for <brand, product and common misspellings> that runs every <how often> and reports what is new since the last run.
-
-Search each platform for every term, newest first where the search can sort that way, and keep a record of the posts you have already seen so each run only reports new ones. On Reddit, search comments as well as posts.
-
-Then report:
-- The new mentions by platform, each with its link and its numbers.
-- The overall sentiment and the themes, quoting a few representative posts.
-- The mentions spreading fastest, and any complaint that keeps coming back.
-- Anything that needs a reply today, and why.
-
-Leave out posts that only share a word with the brand, and say how you told them apart.
+Set up social listening for <brand, product and common misspellings> that runs every <how often> and reports what is new since the last run: the mentions by platform, the sentiment toward the brand, the themes, the posts spreading fastest and what needs a reply today.
 
 Get the data with the SocialTap tools. The endpoints, in the order the task uses them:
 - TikTok Search API (tiktok.search_posts): search with platform "tiktok", type "posts"

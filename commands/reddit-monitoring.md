@@ -12,6 +12,7 @@ For each match, read the post's comments to see whether someone already answered
 Then give me one table, a row per match, with the link, subreddit, author, date, score, the sentence that mentions the keyword, whether it asks for a recommendation or reports a problem, and whether it already has a good answer. Put the ones worth answering first, and say in a sentence why for each of the top five.
 
 Get the data with the SocialTap tools. The endpoints, in the order the task uses them:
+- Reddit Subreddit Search API (reddit.search_subreddits): search with platform "reddit", type "communities"
 - Reddit Search API (reddit.search_posts): search with platform "reddit", type "posts"
 - Reddit Comment Search API (reddit.search_comments): search with platform "reddit", type "comments"
 - Reddit Subreddit Posts API (reddit.subreddit_posts): call_endpoint with endpoint "reddit.subreddit_posts"
