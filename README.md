@@ -435,6 +435,22 @@ hermes mcp add socialtap --url https://socialtap.dev/mcp --auth oauth
 
 Sign in: the command opens your browser. Later, `hermes mcp login socialtap`, then `/reload mcp` in a session that is open.
 
+### OpenClaw
+
+```shell
+openclaw mcp add socialtap --url https://socialtap.dev/mcp --transport streamable-http --auth oauth
+```
+
+([examples/openclaw/add.sh](examples/openclaw/add.sh))
+
+Sign in: `openclaw mcp login socialtap` prints a sign-in link: open it and approve until it says you're connected. `openclaw mcp doctor socialtap --probe` lists the tools it can use.
+
+### Muse
+
+Sign in: Muse reads SocialTap's setup guide and does each step. When it asks, sign in to SocialTap in your browser.
+
+[Open in Muse](https://muse.ai/?prompt=Read+https%3A%2F%2Fsocialtap.dev%2Fsetup.md+%28with+curl+if+you+can+run+commands%29+and+follow+it+to+set+up+SocialTap+for+me.)
+
 ### Raycast
 
 ```
