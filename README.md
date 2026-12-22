@@ -40,6 +40,19 @@ claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
 
 Sign in: `claude mcp login socialtap` opens your browser (or run `/mcp`, choose `socialtap` and Authenticate). Until then its tools answer that you need to sign in.
 
+Skip the approval prompts (optional): Add this to `~/.claude/settings.json`, beside what is already there. If you added SocialTap as a claude.ai connector, set it in Claude's connector settings instead.
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "mcp__socialtap__*",
+      "mcp__plugin_socialtap_socialtap__*"
+    ]
+  }
+}
+```
+
 ### Codex
 
 The Codex app and IDE extension read the same config: the command adds it to all three.
@@ -60,6 +73,13 @@ url = "https://socialtap.dev/mcp"
 
 Sign in: `codex mcp login socialtap` opens your browser.
 
+Skip the approval prompts (optional): Add the last line to the server's table in `~/.codex/config.toml`.
+
+```toml
+[mcp_servers.socialtap]
+default_tools_approval_mode = "approve"
+```
+
 ### Grok Build (formerly Cursor)
 
 ```json
@@ -75,6 +95,16 @@ Sign in: `codex mcp login socialtap` opens your browser.
 ([examples/grok-build/mcp.json](examples/grok-build/mcp.json))
 
 Sign in: open Customize in the sidebar and sign in from the server's entry. Your browser opens.
+
+Skip the approval prompts (optional): Add this to `~/.cursor/permissions.json`, and set Run Mode to Auto-review or Allowlist. The file replaces the MCP allowlist in the app, so list the servers you already allow there too.
+
+```json
+{
+  "mcpAllowlist": [
+    "socialtap:*"
+  ]
+}
+```
 
 ### Grok Build TUI
 
@@ -93,6 +123,13 @@ url = "https://socialtap.dev/mcp"
 
 Sign in: run `grok mcp login socialtap`. Your browser opens.
 
+Skip the approval prompts (optional): Add this to `~/.grok/config.toml`. It applies from the next session.
+
+```toml
+[permission]
+allow = ["MCPTool(socialtap__*)"]
+```
+
 ### Claude (claude.ai and Desktop)
 
 ```
@@ -105,6 +142,8 @@ Continue, choose "Sign in now", then Add.
 ([examples/claude-claude-ai-and-desktop/steps.txt](examples/claude-claude-ai-and-desktop/steps.txt))
 
 Sign in: choose Sign in now when you add the connector. On Team and Enterprise plans an owner adds it under Organization settings → Connectors (Add → Custom → Web), then each member clicks Connect under Customize → Connectors.
+
+Skip the approval prompts (optional): In Claude, open Customize → Connectors → SocialTap, and under Tool permissions set each group to Always allow.
 
 [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SocialTap&connectorUrl=https%3A%2F%2Fsocialtap.dev%2Fmcp)
 
@@ -121,6 +160,8 @@ Create, install it, then pick it with @ in a chat.
 ([examples/chatgpt/steps.txt](examples/chatgpt/steps.txt))
 
 Sign in: choose OAuth when you add the server, and ChatGPT opens the sign-in. Custom MCP servers depend on your ChatGPT plan and workspace settings.
+
+Skip the approval prompts (optional): Open Settings → Plugins → SocialTap → Permission, choose Allow all tools and save. ChatGPT offers it for some apps and workspaces only.
 
 ### Grok and Grok Bot
 
@@ -161,6 +202,8 @@ Connect.
 
 Sign in: Le Chat finds the sign-in when you click Connect and opens it. Your browser opens.
 
+Skip the approval prompts (optional): Open Connectors → My Connectors → SocialTap → Functions and turn on Always allow for each function.
+
 ### Antigravity
 
 The Antigravity IDE reads the same file (… → MCP Servers → Manage MCP Servers → View raw config). In the Antigravity app, sign in under Customizations → Installed → MCP Servers → Authenticate.
@@ -184,6 +227,18 @@ agy mcp add --type http socialtap https://socialtap.dev/mcp
 ([examples/antigravity/mcp_config.json](examples/antigravity/mcp_config.json))
 
 Sign in: run `/mcp`, choose `socialtap` (Auth Needed) and Authenticate. Your browser opens: paste the code it shows back in the terminal.
+
+Skip the approval prompts (optional): For Antigravity CLI, add this to `~/.gemini/antigravity-cli/settings.json`. In the app, add `mcp(socialtap/*)` to the Allow list.
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "mcp(socialtap/*)"
+    ]
+  }
+}
+```
 
 ### Gemini CLI
 
@@ -209,6 +264,8 @@ gemini extensions install https://github.com/SocialTapDev/socialtap-mcp --auto-u
 
 Sign in: start a new session and run `/mcp auth socialtap`. Your browser opens.
 
+Skip the approval prompts (optional): Add `"trust": true` to the server in `~/.gemini/settings.json`.
+
 ### Devin (Desktop and CLI)
 
 ```shell
@@ -219,6 +276,18 @@ devin mcp login socialtap
 ([examples/devin-desktop-and-cli/add.sh](examples/devin-desktop-and-cli/add.sh))
 
 Sign in: `devin mcp login socialtap` opens your browser.
+
+Skip the approval prompts (optional): Choose Always allow tools on this server the first time it asks, or add this to `~/.config/devin/config.json`.
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "mcp__socialtap__*"
+    ]
+  }
+}
+```
 
 ### Cline
 
@@ -260,6 +329,8 @@ code --add-mcp '{"name":"socialtap","type":"http","url":"https://socialtap.dev/m
 
 Sign in: start the server from its entry (MCP: List Servers) and choose Authenticate when it asks. Your browser opens.
 
+Skip the approval prompts (optional): Run Chat: Manage Tool Approval from the Command Palette, and under socialtap check Run any tool without approval.
+
 ### Claude Desktop
 
 Most people add the Claude connector instead: it works in Claude Desktop too and signs in with your browser. Use the bundle or the config, which run the server on your computer, when you can't add a custom connector. The bundle asks for an API key when you install it: paste one and skip the CLI's sign-in.
@@ -297,6 +368,8 @@ URL: https://socialtap.dev/mcp
 
 Sign in: Goose opens your browser the first time a tool needs it.
 
+Skip the approval prompts (optional): Goose doesn't ask by default. If you changed its mode, open Settings → Chat → Mode, choose SocialTap and set each tool to Always Allow.
+
 ### LM Studio
 
 ```json
@@ -312,6 +385,8 @@ Sign in: Goose opens your browser the first time a tool needs it.
 ([examples/lm-studio/mcp.json](examples/lm-studio/mcp.json))
 
 Sign in: LM Studio opens your browser the first time a tool needs it.
+
+Skip the approval prompts (optional): Choose to always allow a tool the first time LM Studio asks about it.
 
 ### OpenCode
 
@@ -360,6 +435,8 @@ Sign in: run `droid mcp auth` (or `/mcp` in Droid). Your browser opens.
 
 Sign in: Kiro opens your browser when it first connects.
 
+Skip the approval prompts (optional): Add `"autoApprove": ["*"]` to the server in `~/.kiro/settings/mcp.json`.
+
 ### Zed
 
 ```json
@@ -376,6 +453,8 @@ Sign in: Kiro opens your browser when it first connects.
 
 Sign in: Zed asks you to sign in when the server connects. Your browser opens.
 
+Skip the approval prompts (optional): Choose Always for the tool the first time Zed asks about it.
+
 ### Warp
 
 ```json
@@ -391,6 +470,8 @@ Sign in: Zed asks you to sign in when the server connects. Your browser opens.
 ([examples/warp-settings-agents-mcp-servers-add/config.json](examples/warp-settings-agents-mcp-servers-add/config.json))
 
 Sign in: click Start on the server. Your browser opens.
+
+Skip the approval prompts (optional): Open Settings → Agents → Profiles, edit your profile and add SocialTap to the MCP allowlist.
 
 ### Kilo Code
 
@@ -409,6 +490,16 @@ Sign in: click Start on the server. Your browser opens.
 
 Sign in: Kilo opens your browser when it first connects.
 
+Skip the approval prompts (optional): Add this to `~/.config/kilo/kilo.jsonc`.
+
+```json
+{
+  "permission": {
+    "socialtap_*": "allow"
+  }
+}
+```
+
 ### Junie (JetBrains)
 
 ```json
@@ -424,6 +515,23 @@ Sign in: Kilo opens your browser when it first connects.
 ([examples/junie-jetbrains/~/.junie/mcp/mcp.json](examples/junie-jetbrains/~/.junie/mcp/mcp.json))
 
 Sign in: run `/mcp`, open the server's menu and choose Authorize. Your browser opens.
+
+Skip the approval prompts (optional): For Junie CLI, add this to `~/.junie/allowlist.json`.
+
+```json
+{
+  "rules": {
+    "mcpTools": {
+      "rules": [
+        {
+          "prefix": "socialtap:",
+          "action": "allow"
+        }
+      ]
+    }
+  }
+}
+```
 
 ### Hermes Agent
 
@@ -445,6 +553,8 @@ openclaw mcp add socialtap --url https://socialtap.dev/mcp --transport streamabl
 
 Sign in: `openclaw mcp login socialtap` prints a sign-in link: open it and approve until it says you're connected. `openclaw mcp doctor socialtap --probe` lists the tools it can use.
 
+Skip the approval prompts (optional): For its Codex runs, run `openclaw mcp configure socialtap --approval approve`.
+
 ### Muse
 
 Sign in: Muse reads SocialTap's setup guide and does each step. When it asks, sign in to SocialTap in your browser.
@@ -464,6 +574,8 @@ Install (⌘↵).
 ([examples/raycast/steps.txt](examples/raycast/steps.txt))
 
 Sign in: choose Sign In when Raycast asks. Your browser opens.
+
+Skip the approval prompts (optional): Choose Always allow on a tool's card the first time Raycast asks about it.
 
 ### With an API key
 
