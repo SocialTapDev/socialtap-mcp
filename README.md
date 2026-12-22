@@ -38,7 +38,7 @@ claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
 
 ([examples/claude-code/.mcp.json](examples/claude-code/.mcp.json))
 
-Sign in: `claude mcp login socialtap` opens your browser (or run `/mcp`, choose `socialtap` and Authenticate). Until then its tools answer that you need to sign in.
+Sign in: `claude mcp login socialtap` opens your browser (or run `/mcp`, choose `socialtap` and Authenticate). Until then its data tools answer only a day's free requests, then ask you to sign in.
 
 Skip the approval prompts (optional): Add this to `~/.claude/settings.json`, beside what is already there. If you added SocialTap as a claude.ai connector, set it in Claude's connector settings instead.
 
