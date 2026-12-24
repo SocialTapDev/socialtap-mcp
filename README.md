@@ -2,7 +2,7 @@
 
 [![SocialTap on Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.socialtap/mcp)
 
-Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 33 more platforms, read when your agent asks.
+Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 35 more platforms, read when your agent asks.
 
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
@@ -630,10 +630,10 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | --- | ---: | --- |
 | [LinkedIn MCP](https://socialtap.dev/mcp/linkedin/?ref=gh-socialtap-mcp) | 19 | Posts, profiles, comments, transcripts and more |
 | [Reddit MCP](https://socialtap.dev/mcp/reddit/?ref=gh-socialtap-mcp) | 11 | Posts, profiles, comments, transcripts and more |
-| [X (Twitter) MCP](https://socialtap.dev/mcp/x/?ref=gh-socialtap-mcp) | 15 | Posts, profiles, comments, transcripts and more |
+| [X (Twitter) MCP](https://socialtap.dev/mcp/x/?ref=gh-socialtap-mcp) | 16 | Posts, profiles, comments, transcripts and more |
 | [Instagram MCP](https://socialtap.dev/mcp/instagram/?ref=gh-socialtap-mcp) | 25 | Posts, profiles, comments, transcripts and more |
 | [YouTube MCP](https://socialtap.dev/mcp/youtube/?ref=gh-socialtap-mcp) | 19 | Posts, profiles, comments, transcripts and more |
-| [TikTok MCP](https://socialtap.dev/mcp/tiktok/?ref=gh-socialtap-mcp) | 32 | Posts, profiles, comments, transcripts and more |
+| [TikTok MCP](https://socialtap.dev/mcp/tiktok/?ref=gh-socialtap-mcp) | 33 | Posts, profiles, comments, transcripts and more |
 | [Facebook MCP](https://socialtap.dev/mcp/facebook/?ref=gh-socialtap-mcp) | 21 | Posts, profiles, advertisers, comments and more |
 | [Threads MCP](https://socialtap.dev/mcp/threads/?ref=gh-socialtap-mcp) | 6 | Posts, profiles, comments and contacts |
 | [GitHub MCP](https://socialtap.dev/mcp/github/?ref=gh-socialtap-mcp) | 19 | Profiles, comments, contacts, repositories and more |
@@ -658,10 +658,12 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | [Kick MCP](https://socialtap.dev/mcp/kick/?ref=gh-socialtap-mcp) | 2 | Posts and transcripts |
 | [Linktree MCP](https://socialtap.dev/mcp/linktree/?ref=gh-socialtap-mcp) | 2 | Profiles and web results |
 | [Apple Podcasts MCP](https://socialtap.dev/mcp/applepodcasts/?ref=gh-socialtap-mcp) | 1 | Transcripts |
+| [Discord MCP](https://socialtap.dev/mcp/discord/?ref=gh-socialtap-mcp) | 1 | Usernames |
 | [Komi MCP](https://socialtap.dev/mcp/komi/?ref=gh-socialtap-mcp) | 1 | Pages |
 | [Lnk.Bio MCP](https://socialtap.dev/mcp/linkbio/?ref=gh-socialtap-mcp) | 1 | Profiles |
 | [Linkme MCP](https://socialtap.dev/mcp/linkme/?ref=gh-socialtap-mcp) | 1 | Profiles |
 | [Pillar MCP](https://socialtap.dev/mcp/pillar/?ref=gh-socialtap-mcp) | 1 | Pages |
+| [Roblox MCP](https://socialtap.dev/mcp/roblox/?ref=gh-socialtap-mcp) | 1 | Usernames |
 | [Yelp MCP](https://socialtap.dev/mcp/yelp/?ref=gh-socialtap-mcp) | 1 | Web results |
 
 ## Example
