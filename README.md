@@ -2,7 +2,7 @@
 
 [![SocialTap on Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.socialtap/mcp)
 
-Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 35 more platforms, read when your agent asks.
+Live public social media data for Claude Code, Codex, Grok Build, Claude, ChatGPT and any MCP client: posts, profiles, comments and transcripts from LinkedIn, Reddit, X (Twitter), Instagram, YouTube, TikTok, Facebook and 36 more platforms, read when your agent asks.
 
 - **Server URL:** `https://socialtap.dev/mcp` (remote, Streamable HTTP). Nothing to install or run.
 - **Sign-in:** your client opens a browser the first time (OAuth). No key in a config file, and no login to any social platform.
@@ -608,7 +608,7 @@ What a client lists by default:
 | `get_contact` | Emails, phone numbers and links a creator published in their bio, on their link-in-bio page or on their own website, each with the page it was found on. |
 | `get_engagement` | Engagement rate, average views, likes and comments, posting cadence and top post of an account, computed from recent posts the same way on every platform. |
 | `get_playlist` | Public playlists and collections of posts curated by an account, with their title, owner, cover and post count. |
-| `search` | Search a platform by query for ads, advertisers, albums, businesses, channels, comments, communities, events, groups, hashtags, issues, jobs, places, playlists, podcasts, posts, products, profiles, repositories, sounds, suggestions, top or wiki_pages. |
+| `search` | Search a platform by query for ads, advertisers, albums, businesses, channels, comments, communities, events, groups, hashtags, issues, jobs, places, playlists, podcasts, posts, products, profiles, repositories, sounds, suggestions, top, videos or wiki_pages. |
 | `call_endpoint` | Call any endpoint by the ID find_endpoint gives (tiktok.sound_posts), with the arguments it gives: the data the other tools here don't cover. |
 | `batch` | For two or more links, handles or queries of one kind (three profiles, ten posts' comments): one call for all of them, instead of one call each. |
 | `search_docs` | Search the SocialTap docs (guides, the API reference, error codes, schemas, pricing) for a question or term: returns the best-matching sections with their page, a snippet and the path to read with read_doc. |
@@ -629,10 +629,10 @@ Add `?tools=all` to the server URL to list every tool, or name toolsets: `minima
 | Platform | Tools | Data |
 | --- | ---: | --- |
 | [LinkedIn MCP](https://socialtap.dev/mcp/linkedin/?ref=gh-socialtap-mcp) | 19 | Posts, profiles, comments, transcripts and more |
-| [Reddit MCP](https://socialtap.dev/mcp/reddit/?ref=gh-socialtap-mcp) | 11 | Posts, profiles, comments, transcripts and more |
+| [Reddit MCP](https://socialtap.dev/mcp/reddit/?ref=gh-socialtap-mcp) | 12 | Posts, profiles, comments, transcripts and more |
 | [X (Twitter) MCP](https://socialtap.dev/mcp/x/?ref=gh-socialtap-mcp) | 16 | Posts, profiles, comments, transcripts and more |
 | [Instagram MCP](https://socialtap.dev/mcp/instagram/?ref=gh-socialtap-mcp) | 25 | Posts, profiles, comments, transcripts and more |
-| [YouTube MCP](https://socialtap.dev/mcp/youtube/?ref=gh-socialtap-mcp) | 19 | Posts, profiles, comments, transcripts and more |
+| [YouTube MCP](https://socialtap.dev/mcp/youtube/?ref=gh-socialtap-mcp) | 20 | Posts, profiles, comments, transcripts and more |
 | [TikTok MCP](https://socialtap.dev/mcp/tiktok/?ref=gh-socialtap-mcp) | 33 | Posts, profiles, comments, transcripts and more |
 | [Facebook MCP](https://socialtap.dev/mcp/facebook/?ref=gh-socialtap-mcp) | 21 | Posts, profiles, advertisers, comments and more |
 | [Threads MCP](https://socialtap.dev/mcp/threads/?ref=gh-socialtap-mcp) | 6 | Posts, profiles, comments and contacts |
