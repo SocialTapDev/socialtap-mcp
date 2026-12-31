@@ -1,1 +1,1 @@
-agy mcp add --type http socialtap https://socialtap.dev/mcp
+agy mcp add --type http socialtap https://socialtap.dev/mcp?auth=required

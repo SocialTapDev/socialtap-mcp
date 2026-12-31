@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "socialtap": {
-      "url": "https://socialtap.dev/mcp"
+      "url": "https://socialtap.dev/mcp?auth=required"
     }
   }
 }

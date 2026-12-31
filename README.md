@@ -20,7 +20,7 @@ In Claude Code, this repository is also a plugin: `/plugin marketplace add Socia
 Signed in to Claude Code with a paid claude.ai plan? `claude mcp add --web socialtap https://socialtap.dev/mcp` adds the Claude connector instead, so one sign-in covers Claude and Claude Code.
 
 ```shell
-claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
+claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp?auth=required
 ```
 
 ([examples/claude-code/add.sh](examples/claude-code/add.sh))
@@ -30,7 +30,7 @@ claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
   "mcpServers": {
     "socialtap": {
       "type": "http",
-      "url": "https://socialtap.dev/mcp"
+      "url": "https://socialtap.dev/mcp?auth=required"
     }
   }
 }
@@ -38,7 +38,7 @@ claude mcp add --transport http --scope user socialtap https://socialtap.dev/mcp
 
 ([examples/claude-code/.mcp.json](examples/claude-code/.mcp.json))
 
-Sign in: `claude mcp login socialtap` opens your browser (or run `/mcp`, choose `socialtap` and Authenticate). Until then its data tools answer only a day's free requests, then ask you to sign in.
+Sign in: Claude Code opens your browser to sign in when it connects (or run `claude mcp login socialtap`, or `/mcp` → `socialtap` → Authenticate).
 
 Skip the approval prompts (optional): Add this to `~/.claude/settings.json`, beside what is already there. If you added SocialTap as a claude.ai connector, set it in Claude's connector settings instead.
 
@@ -58,7 +58,7 @@ Skip the approval prompts (optional): Add this to `~/.claude/settings.json`, bes
 The Codex app and IDE extension read the same config: the command adds it to all three.
 
 ```shell
-codex mcp add socialtap --url https://socialtap.dev/mcp
+codex mcp add socialtap --url https://socialtap.dev/mcp?auth=required
 codex mcp login socialtap
 ```
 
@@ -66,7 +66,7 @@ codex mcp login socialtap
 
 ```toml
 [mcp_servers.socialtap]
-url = "https://socialtap.dev/mcp"
+url = "https://socialtap.dev/mcp?auth=required"
 ```
 
 ([examples/codex/config.toml](examples/codex/config.toml))
@@ -86,7 +86,7 @@ default_tools_approval_mode = "approve"
 {
   "mcpServers": {
     "socialtap": {
-      "url": "https://socialtap.dev/mcp"
+      "url": "https://socialtap.dev/mcp?auth=required"
     }
   }
 }
@@ -209,7 +209,7 @@ Skip the approval prompts (optional): Open Connectors → My Connectors → Soci
 The Antigravity IDE reads the same file (… → MCP Servers → Manage MCP Servers → View raw config). In the Antigravity app, sign in under Customizations → Installed → MCP Servers → Authenticate.
 
 ```shell
-agy mcp add --type http socialtap https://socialtap.dev/mcp
+agy mcp add --type http socialtap https://socialtap.dev/mcp?auth=required
 ```
 
 ([examples/antigravity/add.sh](examples/antigravity/add.sh))
@@ -218,7 +218,7 @@ agy mcp add --type http socialtap https://socialtap.dev/mcp
 {
   "mcpServers": {
     "socialtap": {
-      "serverUrl": "https://socialtap.dev/mcp"
+      "serverUrl": "https://socialtap.dev/mcp?auth=required"
     }
   }
 }
